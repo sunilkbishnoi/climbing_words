@@ -73,3 +73,8 @@ p {
     transform: translate(0, -40px);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .texts p { animation: none; transition: none; }
+  .texts p + p { display: none; }
+}
