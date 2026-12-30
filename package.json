@@ -9,6 +9,6 @@
   "keywords": ["html", "css", "word-game", "word-ladder", "puzzle"],
   "author": "Sunil Bishnoi",
   "devDependencies": {
-    "serve": "11.2.0"
+    "serve": "14.2.8"
   }
 }
